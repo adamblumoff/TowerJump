@@ -18,10 +18,7 @@ public class ScoreManager : MonoBehaviour
     }
 
     // Update is called once per frame
-    void Update()
-    {
-        AddScore(1);
-    }
+    
     public void UpdateScore(int playerScore)
     {
         scoreText.text = "Score: " + playerScore;

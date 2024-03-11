@@ -49,13 +49,13 @@ public class CharacterController2D : MonoBehaviour
 
 		playerAnimiator = GetComponent<Animator>();
 		scoreManager = GetComponent<ScoreManager>();
-		y_position = transform.position.y;
+		y_position = gameObject.transform.position.y;
 		
 	}
 
 	void Update()
 	{
-		current_y_position = transform.position.y;
+
 		bool wasGrounded = Grounded;
 		Grounded = false;
 
@@ -76,11 +76,7 @@ public class CharacterController2D : MonoBehaviour
 			DieAnimation();
 			dead = false;
 		}
-		if(current_y_position>y_position)
-		{
-			scoreManager.AddScore(1);
-			y_position = current_y_position;
-		}
+		
 	}
 
 

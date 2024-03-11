@@ -36,7 +36,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -13.32, y: -0.47, z: 0}
-  m_LocalScale: {x: 15, y: 15, z: 1}
+  m_LocalScale: {x: 5, y: 5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1935829873777698083}
@@ -179,7 +179,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   bulletSpawner: {fileID: 4575521183342709317}
-  bulletPrefab: {fileID: 4507998709644134548, guid: e3bab0a4c123e8048a81101fec08ceaa, type: 3}
+  bulletPrefab: {fileID: 4507998709644134548, guid: 21d0591e5c9c1124bb44b98674a565fe, type: 3}
   animator: {fileID: 6111498901287257471}
 --- !u!114 &6446977123989737117
 MonoBehaviour:
@@ -193,7 +193,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d08f91df3bd212f429df17f53ce2f364, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  JumpForce: 2000
+  JumpForce: 900
   MovementSmoothing: 0.055
   AirControl: 1
   WhatIsGround:
@@ -202,7 +202,7 @@ MonoBehaviour:
   GroundCheck: {fileID: 5488109415229847604}
   CeilingCheck: {fileID: 1935829873777698083}
   health: 100
-  airFactor: 0.95
+  airFactor: 1
   OnLandEvent:
     m_PersistentCalls:
       m_Calls:
@@ -316,8 +316,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   tilemapPrefabs:
-  - {fileID: 514208642910867649, guid: 8da07facb7352804180d2c1251b64fcb, type: 3}
-  - {fileID: 3866112773676681268, guid: 737e7732739493e448f6524c1b78b501, type: 3}
+  - {fileID: 3866112773676681268, guid: 223a5238a80348542898bb316114ee50, type: 3}
+  - {fileID: 3866112773676681268, guid: 86d9cd19f7b60054c881cb70c35231a1, type: 3}
+  - {fileID: 3866112773676681268, guid: da82eb4f94d92ec409aa866a5079fa17, type: 3}
+  - {fileID: 3866112773676681268, guid: a30cdacd4d91d654eb9c658ce07e4f75, type: 3}
   player: {fileID: 5660232831766445891}
 --- !u!1 &488115467758664030
 GameObject:
